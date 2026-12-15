@@ -1,0 +1,89 @@
+.main {
+    max-width: 100%;
+    width: 100%;
+}
+
+.first-page {}
+
+.first-page__container {
+    max-width: 1160px;
+    padding: 0 20px;
+    padding-top: 125px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.first-page__img {
+    max-width: 440px;
+    max-height: 680px;
+}
+
+.first-page__text {
+    max-width: 430px;
+}
+
+.first-page__text h2 {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 50px;
+    letter-spacing: 0%;
+    color: #1b23687;
+}
+
+.first-page__text__paraghraf {
+    margin-top: 42px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+
+}
+
+.first-page__btn {
+    margin-top: 65px;
+
+}
+
+.footer {
+    background-color: #454545;
+
+
+}
+
+.footer__container {
+    max-width: 1440px;
+    padding: 0 20px;
+    padding-top: 55px;
+    padding-bottom: 55px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+
+
+}
+
+.footer__text {
+    font-weight: 450;
+    font-style: Medium;
+    font-size: 30px;
+    line-height: 30px;
+    letter-spacing: 0%;
+
+    max-width: 400px;
+}
+
+.footer__text__span {
+    color: green;
+}
+
+.footer__logos {}
+
+.footer__logos__logo {}
+
+.dosyk__text {
+    font-size: 96px;
+    font-weight: 600;
+    font-family: 'Courier New', Courier, monospace; 
+    color: rgb(242, 16, 16);
+}
